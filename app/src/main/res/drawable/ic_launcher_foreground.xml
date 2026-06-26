@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Sun Batteries — Adaptive Icon Foreground: glowing sun with 8 rays -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Outer glow ring -->
+    <path
+        android:pathData="M54,54 m-34,0 a34,34 0 1,0 68,0 a34,34 0 1,0 -68,0"
+        android:strokeWidth="4"
+        android:strokeColor="#33FFB300"
+        android:fillColor="#00000000"/>
+
+    <!-- Ray 1 - Top -->
+    <path android:pathData="M54,12 L50,30 L58,30 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="linear"
+                android:startX="54" android:startY="12"
+                android:endX="54" android:endY="30">
+                <item android:offset="0" android:color="#FFFFB300"/>
+                <item android:offset="1" android:color="#CCFF6D00"/>
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Ray 2 - Top-Right -->
+    <path android:pathData="M83,23 L68,35 L74,41 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="linear"
+                android:startX="83" android:startY="23"
+                android:endX="71" android:endY="38">
+                <item android:offset="0" android:color="#FFFFB300"/>
+                <item android:offset="1" android:color="#CCFF6D00"/>
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Ray 3 - Right -->
+    <path android:pathData="M96,54 L78,50 L78,58 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="linear"
+                android:startX="96" android:startY="54"
+                android:endX="78" android:endY="54">
+                <item android:offset="0" android:color="#FFFFB300"/>
+                <item android:offset="1" android:color="#CCFF6D00"/>
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Ray 4 - Bottom-Right -->
+    <path android:pathData="M83,85 L74,67 L68,73 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="linear"
+                android:startX="83" android:startY="85"
+                android:endX="71" android:endY="70">
+                <item android:offset="0" android:color="#FFFFB300"/>
+                <item android:offset="1" android:color="#CCFF6D00"/>
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Ray 5 - Bottom -->
+    <path android:pathData="M54,96 L58,78 L50,78 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="linear"
+                android:startX="54" android:startY="96"
+                android:endX="54" android:endY="78">
+                <item android:offset="0" android:color="#FFFFB300"/>
+                <item android:offset="1" android:color="#CCFF6D00"/>
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Ray 6 - Bottom-Left -->
+    <path android:pathData="M25,85 L40,73 L34,67 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="linear"
+                android:startX="25" android:startY="85"
+                android:endX="37" android:endY="70">
+                <item android:offset="0" android:color="#FFFFB300"/>
+                <item android:offset="1" android:color="#CCFF6D00"/>
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Ray 7 - Left -->
+    <path android:pathData="M12,54 L30,58 L30,50 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="linear"
+                android:startX="12" android:startY="54"
+                android:endX="30" android:endY="54">
+                <item android:offset="0" android:color="#FFFFB300"/>
+                <item android:offset="1" android:color="#CCFF6D00"/>
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Ray 8 - Top-Left -->
+    <path android:pathData="M25,23 L34,41 L40,35 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="linear"
+                android:startX="25" android:startY="23"
+                android:endX="37" android:endY="38">
+                <item android:offset="0" android:color="#FFFFB300"/>
+                <item android:offset="1" android:color="#CCFF6D00"/>
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Sun core circle with gradient -->
+    <path android:pathData="M54,54 m-20,0 a20,20 0 1,0 40,0 a20,20 0 1,0 -40,0">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="radial"
+                android:centerX="54"
+                android:centerY="48"
+                android:gradientRadius="22">
+                <item android:offset="0"   android:color="#FFFFFFEE"/>
+                <item android:offset="0.4" android:color="#FFFFCC00"/>
+                <item android:offset="1"   android:color="#FFFF6D00"/>
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Inner highlight shimmer -->
+    <path
+        android:pathData="M47,45 Q54,40 61,45 Q56,43 47,45 Z"
+        android:fillColor="#55FFFFFF"/>
+
+</vector>

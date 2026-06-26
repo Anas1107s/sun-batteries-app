@@ -1,0 +1,32 @@
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# Firebase configurations & credentials
+app/google-services.json
+admin-web/.env
+admin-web/.env.local
+admin-web/.env.production
+admin-web/.env.*.local
+
+# Keystores & Signing Keys
+*.jks
+*.keystore
+secrets.properties
+
+# Build & Dependency Outputs
+**/build/
+**/node_modules/
+**/dist/
